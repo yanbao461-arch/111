@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我的个人空间</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:Arial,"Microsoft YaHei",sans-serif;
+background:#080d1b;color:white;
+line-height:1.8;
+}
+header{
+padding:22px 8%;
+display:flex;justify-content:space-between;
+align-items:center;
+border-bottom:1px solid #26314a;
+}
+.logo{font-size:23px;font-weight:bold;color:#60d5ff}
+nav a{color:#ddd;text-decoration:none;margin-left:18px}
+.hero{
+min-height:75vh;display:flex;flex-direction:column;
+justify-content:center;align-items:center;text-align:center;
+padding:50px 20px;
+background:radial-gradient(ellipse at top,#193d70,#080d1b 70%);
+}
+.hero h1{font-size:clamp(38px,8vw,68px);line-height:1.3}
+.hero h1 span{color:#62d5ff}
+.hero p{color:#b5c4da;margin:20px 0;font-size:18px}
+.btn{
+display:inline-block;padding:12px 30px;
+background:linear-gradient(90deg,#168cff,#8b5cf6);
+border-radius:30px;color:white;text-decoration:none;
+margin-top:15px;
+}
+section{padding:65px 8%;text-align:center}
+h2{font-size:30px;margin-bottom:25px}
+.cards{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;margin-top:30px
+}
+.card{
+background:#131d32;border:1px solid #293b5c;
+padding:28px;border-radius:18px;
+transition:.3s;
+}
+.card:hover{transform:translateY(-7px);border-color:#60d5ff}
+.card h3{color:#60d5ff;margin-bottom:12px}
+.card p{color:#b5c4da}
+.about{color:#c3d0e2;max-width:700px;margin:auto}
+footer{
+text-align:center;padding:25px;
+border-top:1px solid #26314a;color:#91a2bb;
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">✦ 我的空间</div>
+<nav>
+<a href="#home">首页</a>
+<a href="#about">关于</a>
+<a href="#contact">联系</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h1>探索属于我的<br><span>精彩世界</span></h1>
+<p>欢迎来到我的个人网站，记录生活，分享梦想。</p>
+<a href="#about" class="btn">探索更多 ↓</a>
+</div>
+
+<section id="about">
+<h2>关于我</h2>
+<p class="about">
+你好！欢迎来到我的个人空间。
+这里是我的数字小天地，
+我将在这里分享我的兴趣、生活、
+创意和未来的梦想。
+希望你喜欢这个地方！
+</p>
+</section>
+
+<section>
+<h2>我的精彩世界</h2>
+<div class="cards">
+<div class="card">
+<h3>🌍 探索世界</h3>
+<p>发现新鲜事物，感受世界的精彩。</p>
+</div>
+<div class="card">
+<h3>🚀 创意梦想</h3>
+<p>记录灵感，让每一个想法都有机会实现。</p>
+</div>
+<div class="card">
+<h3>✨ 美好生活</h3>
+<p>珍惜每一天，记录生活中的美好。</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>联系我</h2>
+<p class="about">感谢你的访问！期待与你分享更多精彩。</p>
+<a class="btn" href="#home">返回首页 ↑</a>
+</section>
+
+<footer>
+© 2026 我的个人空间 | 用心创造美好
+</footer>
+</body>
+</html>
